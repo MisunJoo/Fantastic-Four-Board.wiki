@@ -44,7 +44,7 @@ INSERT INTO article(title, name, regdate, category_id)
 VALUES('Spring 레퍼런스 8장 스프링의 관점 지향 프로그래밍 ', 'mama80' , now(), 2);
 
 INSERT INTO article(title, name, regdate, category_id)
-VALUES('Spring 레퍼런스 13장 JDBC를 사용한 데이터 접근 'dpudpu' , now(), 2);
+VALUES('Spring 레퍼런스 13장 JDBC를 사용한 데이터 접근', 'dpudpu' , now(), 2);
 
 INSERT INTO article(title, name, regdate, category_id)
 VALUES('Spring JDBC  ', 'dpudpu' , now(), 2);
