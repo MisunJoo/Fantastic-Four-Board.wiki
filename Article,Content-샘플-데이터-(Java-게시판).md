@@ -1,3 +1,7 @@
+
+- Java 게시판은 category_id가 1이다.
+- Spring 게시판은 category_id가 2이다.
+
 ## Article
 
 ```mysql
