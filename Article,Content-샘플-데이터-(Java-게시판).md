@@ -1,5 +1,6 @@
 ## Article
 
+```mysql
 INSERT INTO article(title, name, regdate, category_id) 
 VALUSE ('접근 제어자, private한 생성자, 추상클래스・static 메소드를 활용한 객체 생성 ', 'name', now(), 1);
 
@@ -29,10 +30,11 @@ VALUSE ('Java에서 외부 프로세스를 실행할 때', 'name', now(), 1);
 
 INSERT INTO article(title, name, regdate, category_id)
 VALUSE ('Java 정규식 표현(Regular Expression)에 대해 ', 'name', now(), 1);
-
+```
 
 ## Content
 
+```mysql
 INSERT INTO content(article_id, content)
 VALUES('11','.java 파일 —> `javac .java`를 통해 .class파일 (byte 코드; 중간코드) 생성 —> JVM을 통해 실행(Interpreting)
 javac: Compiler (JDK) java: JVM (JRE) **Interpreting**: 중간코드를 각 하드웨어에 따른 기계어로 번역');
@@ -82,3 +84,4 @@ VALUES('19','많은 사용자 요청을 처리하는 Tomcat 같은 Java 웹 애�
 INSERT INTO content(article_id, content)
 VALUES('20','- 텍스트 처리 작업에 매우 유용합니다.
 - 데이터 검증(주민번호, 휴대폰 번호등등)에 사용되기도 합니다.');
+```
