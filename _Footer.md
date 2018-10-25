@@ -108,3 +108,4 @@ CREATE TABLE content (
 	PRIMARY KEY(article_id));
 ```
 
+
