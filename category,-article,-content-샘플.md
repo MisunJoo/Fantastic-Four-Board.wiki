@@ -11,7 +11,7 @@ category 샘플
 
 
 
-article
+article 샘플
 ==================================
 
 `INSERT INTO article(title, name, regdate, category_id)`
